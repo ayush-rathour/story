@@ -1,0 +1,1003 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>The Curious Coder | AR.dev</title>
+    <meta
+      name="description"
+      content="Ayush Rathour, student developer and UI designer. Started on a phone, now building for the web."
+    />
+    <meta name="theme-color" content="#f0f1fa" />
+    <link rel="icon" href="favicon.ico" sizes="32x32" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="favicon.png" type="image/png" sizes="192x192" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Caveat:wght@600&display=swap"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <svg
+      class="ribbon corner"
+      aria-hidden="true"
+      viewBox="0 0 400 200"
+      preserveAspectRatio="none"
+    >
+      <path d="M90 -40C110 90 220 150 440 140" />
+    </svg>
+    <div class="page">
+      <nav class="top" aria-label="Main">
+        <strong>AR.dev</strong>
+        <a class="pill" href="#contact">Let's talk</a>
+      </nav>
+      <header>
+        <svg
+          class="swoosh"
+          aria-hidden="true"
+          viewBox="0 0 600 600"
+          preserveAspectRatio="none"
+        >
+          <path d="M-20 60C260 100 480 300 500 620" />
+        </svg>
+        <div>
+          <p class="hand">Curiosity first. Code second.</p>
+          <h1>Small screen, big questions.</h1>
+          <p>
+            I'm Ayush Rathour, a student developer and UI designer from
+            Saharanpur, India. I turn ideas into websites and apps that work
+            well and feel good to use.
+          </p>
+        </div>
+        <figure>
+          <img
+            src="profile_photo.webp"
+            alt="Ayush Rathour"
+            width="275"
+            height="335"
+          />
+          <figcaption class="hand">hello, that's me</figcaption>
+        </figure>
+      </header>
+      <svg
+        class="ribbon wave hero-wave"
+        aria-hidden="true"
+        viewBox="0 0 600 120"
+        preserveAspectRatio="none"
+      >
+        <path d="M-40 30C150 120 400 -10 640 80" />
+      </svg>
+      <main>
+        <div class="tabs" role="tablist" aria-label="Sections">
+          <button
+            type="button"
+            class="tab"
+            role="tab"
+            id="tab-story"
+            aria-controls="story"
+          >
+            <svg
+              aria-hidden="true"
+              fill="none"
+              height="18"
+              stroke="currentColor"
+              stroke-width="1.8"
+              viewbox="0 0 24 24"
+              width="18"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M12 20h9" />
+              <path
+                d="M16.376 3.622a1 1 0 0 1 3.002 3.002L7.368 18.635a2 2 0 0 1-.855.506l-2.872.838a.5.5 0 0 1-.62-.62l.838-2.872a2 2 0 0 1 .506-.854z"
+              /></svg
+            ><span class="long">My story</span><span class="short">Story</span>
+          </button>
+          <button
+            type="button"
+            class="tab"
+            role="tab"
+            id="tab-now"
+            aria-controls="now"
+          >
+            <svg
+              aria-hidden="true"
+              fill="none"
+              height="18"
+              stroke="currentColor"
+              stroke-width="1.8"
+              viewbox="0 0 24 24"
+              width="18"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M7 20h10" />
+              <path d="M10 20c5.5-2.5.8-6.4 3-10" />
+              <path
+                d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"
+              />
+              <path
+                d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"
+              /></svg
+            ><span class="long">Life and next</span
+            ><span class="short">Life</span>
+          </button>
+          <button
+            type="button"
+            class="tab"
+            role="tab"
+            id="tab-skills"
+            aria-controls="skills"
+          >
+            <svg
+              aria-hidden="true"
+              fill="none"
+              height="18"
+              stroke="currentColor"
+              stroke-width="1.8"
+              viewbox="0 0 24 24"
+              width="18"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="m18 16 4-4-4-4" />
+              <path d="m6 8-4 4 4 4" />
+              <path d="m14.5 4-5 16" /></svg
+            >Skills
+          </button>
+          <button
+            type="button"
+            class="tab"
+            role="tab"
+            id="tab-log"
+            aria-controls="log"
+          >
+            <svg
+              aria-hidden="true"
+              fill="none"
+              height="18"
+              stroke="currentColor"
+              stroke-width="1.8"
+              viewbox="0 0 24 24"
+              width="18"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6" />
+              <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18" />
+              <path d="M4 22h16" />
+              <path
+                d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"
+              />
+              <path
+                d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"
+              />
+              <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z" /></svg
+            >Milestones
+          </button>
+          <button
+            type="button"
+            class="tab"
+            role="tab"
+            id="tab-contact"
+            aria-controls="contact"
+          >
+            <svg
+              aria-hidden="true"
+              fill="none"
+              height="18"
+              stroke="currentColor"
+              stroke-width="1.8"
+              viewbox="0 0 24 24"
+              width="18"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <rect width="20" height="16" x="2" y="4" rx="2" />
+              <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" /></svg
+            >Contact
+          </button>
+        </div>
+        <section
+          class="paper"
+          role="tabpanel"
+          id="story"
+          aria-labelledby="tab-story"
+          tabindex="0"
+        >
+          <article class="letter">
+            <p class="from">Saharanpur, India</p>
+            <h2 class="hand">Dear reader,</h2>
+            <p>It started with questions, long before any code.</p>
+            <p>
+              I wanted to see behind the things we use every day. How does a
+              screen know what you tapped? How do all those hidden parts talk
+              without fighting? I had to find out.
+            </p>
+            <p>
+              In 2022 I read everything about tech I could find, then set out to
+              understand it instead of nodding along. I started coding on a
+              phone, because that's what I had. In May 2024 I got a laptop. My
+              projects got room to breathe, and my thumbs got a holiday.
+            </p>
+            <p>
+              It wasn't glamorous. Limited gear made the start harder, and
+              staying consistent took work. But I kept coming back, and I
+              learned that
+              <strong>you don't need it all figured out to begin.</strong> Ask a
+              question, chase the answer, break a few things on the way.
+            </p>
+            <p>
+              Getting something to work once isn't enough. I want to know why it
+              works and how it could be better. (Looking at you, my first
+              website.)
+            </p>
+            <p>
+              I care about small things: the interactions and tweaks nobody
+              asked for but everybody would miss.
+            </p>
+            <p>
+              Every part should feel chosen. “It works” is only the start.
+              <strong>I care how it feels to use.</strong>
+            </p>
+            <p>
+              I'm still learning what great work looks like. Until then: look
+              closer, question the obvious and finish the details, even if
+              nobody checks.
+            </p>
+            <p class="sign hand">Yours curiously,<br />Ayush</p>
+            <p class="hand script">
+              Well! I always have time for coffee, but not always for sleep.
+            </p>
+          </article>
+        </section>
+        <section
+          class="paper"
+          role="tabpanel"
+          id="now"
+          aria-labelledby="tab-now"
+          tabindex="0"
+        >
+          <article>
+            <h2>Student, reader, serial music listener.</h2>
+            <p>
+              I'm in my first year of B.Tech in Computer Science and
+              Engineering. College gives structure to what I taught myself in a
+              wildly random order.
+            </p>
+
+            <div class="facts">
+              <div class="card">
+                <span class="ico" aria-hidden="true"
+                  ><svg
+                    viewBox="0 0 24 24"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path
+                      d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"
+                    />
+                    <path d="M22 10v6" />
+                    <path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5" /></svg
+                ></span>
+                <h3>Doing it properly.</h3>
+                <p>The theory behind everything I learned by breaking it.</p>
+              </div>
+              <div class="card pink">
+                <span class="ico" aria-hidden="true"
+                  ><svg
+                    viewBox="0 0 24 24"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M12 7v14" />
+                    <path d="M16 12h2" />
+                    <path d="M16 8h2" />
+                    <path
+                      d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"
+                    />
+                    <path d="M6 12h2" />
+                    <path d="M6 8h2" /></svg
+                ></span>
+                <h3>Endless tabs, endless books.</h3>
+                <p>Away from the keyboard, rare! I know.</p>
+              </div>
+              <div class="card blue">
+                <span class="ico" aria-hidden="true"
+                  ><svg
+                    viewBox="0 0 24 24"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path
+                      d="M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3"
+                    /></svg
+                ></span>
+                <h3>Music. Always music.</h3>
+                <p>I read and play an unreasonable amount of music.</p>
+              </div>
+            </div>
+          </article>
+          <article>
+            <h2>Past what I know. Past what I've built.</h2>
+            <p>
+              For me, “beyond limits” means missing gear doesn't decide what I
+              try. One day I want to build useful products bigger than a single
+              website.
+            </p>
+            <p>
+              Every answer hands me three new questions and another thing to
+              build.
+            </p>
+            <p>
+              No five-year plan. I'd rather keep building and stay open to ideas
+              I haven't met yet.
+            </p>
+            <div class="seek">
+              <span class="ico" aria-hidden="true"
+                ><svg
+                  viewBox="0 0 24 24"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <circle cx="11" cy="11" r="8" />
+                  <path d="m21 21-4.3-4.3" /></svg
+              ></span>
+              <p>
+                I'm
+                <strong>looking for collaborative and open-source work</strong>
+                with people who know more than me, plus solo projects I can take
+                from start to finish. I usually reply within a day.
+              </p>
+            </div>
+            <p>This page shows how I think. My other pages show what I make.</p>
+          </article>
+        </section>
+        <section
+          class="paper"
+          role="tabpanel"
+          id="skills"
+          aria-labelledby="tab-skills"
+          tabindex="0"
+        >
+          <div class="learn">
+            <h2>4 down, C to go.</h2>
+            <p>Pointers are still winning.</p>
+            <ul aria-label="Learning checklist">
+              <li>HTML &amp; CSS</li>
+              <li>JavaScript</li>
+              <li>Python</li>
+              <li>Git &amp; GitHub</li>
+              <li class="now">C programming, in progress</li>
+            </ul>
+          </div>
+          <div class="group">
+            <h2>Interfaces</h2>
+            <div>
+              <div class="skill">
+                <h3>HTML &amp; CSS</h3>
+                <p>Clean, well-structured pages with reusable patterns.</p>
+              </div>
+              <div class="skill">
+                <h3>UI/UX &amp; responsive design</h3>
+                <p>
+                  Clear hierarchy, careful spacing and layouts that work on any
+                  screen.
+                </p>
+              </div>
+              <div class="skill">
+                <h3>JavaScript</h3>
+                <p>
+                  Interfaces that respond. FinTrack's filter and search was my
+                  biggest test yet.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="group">
+            <h2>Code</h2>
+            <div>
+              <div class="skill">
+                <h3>Python</h3>
+                <p>
+                  Small tools for everyday problems, like calculators and
+                  converters.
+                </p>
+              </div>
+              <div class="skill">
+                <h3>C programming</h3>
+                <p>
+                  I'm learning the basics by solving problems: control
+                  structures, functions, arrays, pointers and memory. Pointers
+                  are fine. I'm fine.
+                </p>
+              </div>
+              <div class="skill">
+                <h3>Extra tech from my projects</h3>
+                <p>
+                  FinTrack, my proudest project, taught me Chart.js and
+                  Progressive Web App tricks. I call these project skills,
+                  because I'm no guru.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="group">
+            <h2>Ship and fix</h2>
+            <div>
+              <div class="skill">
+                <h3>Git &amp; GitHub</h3>
+                <p>Version control, so I can undo mistakes with dignity.</p>
+              </div>
+              <div class="skill">
+                <h3>Deployment</h3>
+                <p>
+                  Sites shipped on Cloudflare Pages and checked in the real
+                  world.
+                </p>
+              </div>
+              <div class="skill">
+                <h3>Browser developer tools</h3>
+                <p>Detective work: finding out why something looks odd.</p>
+              </div>
+            </div>
+          </div>
+          <div class="certs">
+            <h2>Courses and certificates</h2>
+            <p>
+              Courses and workshops with AWS Academy, Be10x, FutureSkills Prime,
+              Google Cloud, MeitY, NASSCOM, NVIDIA, OpenAI, OSEN and SmartEd.
+            </p>
+            <div class="row">
+              <a class="btn" href="https://www.linkedin.com/in/ayushrathourrr/"
+                >See certificates on LinkedIn</a
+              >
+              <a href="#contact">Hiring? Let’s talk</a>
+            </div>
+          </div>
+        </section>
+        <section
+          class="paper"
+          role="tabpanel"
+          id="log"
+          aria-labelledby="tab-log"
+          tabindex="0"
+        >
+          <div class="sticky">Two whole years on a phone!</div>
+          <h2 class="year">2022</h2>
+          <ol class="timeline">
+            <li>
+              <span class="ico" aria-hidden="true"
+                ><svg
+                  viewBox="0 0 24 24"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <rect width="14" height="20" x="5" y="2" rx="2" ry="2" />
+                  <path d="M12 18h.01" /></svg
+              ></span>
+              <time>May 2022</time>
+              <h3>Started coding on a phone</h3>
+              <p>
+                I was curious how tech works, so I started learning on my phone:
+                tutorials, HTML, CSS and sore thumbs. That little spark is still
+                going.
+              </p>
+            </li>
+          </ol>
+          <h2 class="year">2023</h2>
+          <ol class="timeline">
+            <li>
+              <span class="ico" aria-hidden="true"
+                ><svg
+                  viewBox="0 0 24 24"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <circle cx="12" cy="12" r="10" />
+                  <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20" />
+                  <path d="M2 12h20" /></svg
+              ></span>
+              <time>Feb 2023</time>
+              <h3>Built my first full website</h3>
+              <p>
+                I put my first portfolio online with HTML and CSS, then added
+                JavaScript so it could do things. Going from “learning” to
+                “shipping” changed everything. It was also gloriously ugly.
+              </p>
+            </li>
+          </ol>
+          <h2 class="year">2024</h2>
+          <ol class="timeline">
+            <li>
+              <span class="ico" aria-hidden="true"
+                ><svg
+                  viewBox="0 0 24 24"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path
+                    d="M20 16V7a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v9m16 0H4m16 0 1.28 2.55a1 1 0 0 1-.9 1.45H3.62a1 1 0 0 1-.9-1.45L4 16"
+                  /></svg
+              ></span>
+              <time>May 2024</time>
+              <h3>Upgraded from phone to laptop</h3>
+              <p>
+                After two years on a phone, I finally got a laptop! A real
+                keyboard and proper setup meant bigger projects and fewer typos.
+              </p>
+            </li>
+            <li>
+              <span class="ico" aria-hidden="true"
+                ><svg
+                  viewBox="0 0 24 24"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="m7 11 2-2-2-2" />
+                  <path d="M11 13h4" />
+                  <rect width="18" height="18" x="3" y="3" rx="2" ry="2" /></svg
+              ></span>
+              <time>June 2024</time>
+              <h3>Started learning Python</h3>
+              <p>
+                I stepped outside the browser with Python, which reads like
+                English and does everything. I practised scripting, logic and
+                problem solving, and learned that indentation matters. A lot.
+              </p>
+            </li>
+            <li>
+              <span class="ico" aria-hidden="true"
+                ><svg
+                  viewBox="0 0 24 24"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M3 3v16a2 2 0 0 0 2 2h16" />
+                  <path d="M18 17V9" />
+                  <path d="M13 17V5" />
+                  <path d="M8 17v-3" /></svg
+              ></span>
+              <time>October 2024</time>
+              <h3>Launched FinTrack</h3>
+              <p>
+                Say hello to FinTrack, my web app for tracking income, expenses
+                and savings. It was my first truly useful project, with a
+                responsive dashboard, Chart.js charts, export formats, PWA
+                support and smart insights. People around the world have used
+                it, which still amazes me.
+              </p>
+            </li>
+          </ol>
+          <h2 class="year">2025</h2>
+          <ol class="timeline">
+            <li>
+              <span class="ico" aria-hidden="true"
+                ><svg
+                  viewBox="0 0 24 24"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path
+                    d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"
+                  /></svg
+              ></span>
+              <time>May 2025</time>
+              <h3>Built a series of Python tools</h3>
+              <p>
+                I kept adding Python command-line tools: a calculator, currency
+                converter, temperature converter, tip calculator and more. Each
+                taught me cleaner logic, friendlier output and how to fix
+                everyday problems with code instead of grumbling.
+              </p>
+            </li>
+            <li>
+              <span class="ico" aria-hidden="true"
+                ><svg
+                  viewBox="0 0 24 24"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M12 12h.01" />
+                  <path d="M16 6V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2" />
+                  <path d="M22 13a18.15 18.15 0 0 1-20 0" />
+                  <rect width="20" height="14" x="2" y="6" rx="2" /></svg
+              ></span>
+              <time>July 2025</time>
+              <h3>Completed my first paid project</h3>
+              <p>
+                My first paid work! Shaurya and I co-created Varun's artist
+                portfolio. I led UI/UX, the responsive layout and the subtle
+                animations, with real requirements, real deadlines and a real
+                person to keep happy. Character building.
+              </p>
+            </li>
+          </ol>
+          <h2 class="year">2026</h2>
+          <ol class="timeline">
+            <li>
+              <span class="ico" aria-hidden="true"
+                ><svg
+                  viewBox="0 0 24 24"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path
+                    d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"
+                  />
+                  <path d="M20 3v4" />
+                  <path d="M22 5h-4" />
+                  <path d="M4 17v2" />
+                  <path d="M5 18H3" /></svg
+              ></span>
+              <time>March 2026</time>
+              <h3>Upgraded this very portfolio</h3>
+              <p>
+                I gave my portfolio a fresher look and smoother feel, focusing
+                on performance, accessibility and storytelling, so it's less
+                like a PDF and more like a person.
+              </p>
+            </li>
+            <li>
+              <span class="ico" aria-hidden="true"
+                ><svg
+                  viewBox="0 0 24 24"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <line x1="6" x2="6" y1="3" y2="15" />
+                  <circle cx="18" cy="6" r="3" />
+                  <circle cx="6" cy="18" r="3" />
+                  <path d="M18 9a9 9 0 0 1-9 9" /></svg
+              ></span>
+              <time>May - July 2026</time>
+              <h3>Learned Git &amp; GitHub and made my first commit</h3>
+              <p>
+                I began learning version control properly in May (repositories,
+                branches, commits) and pushed my first commit to GitHub in July.
+                Earlier projects, FinTrack included, shipped before I used Git,
+                hence the mysterious lack of history. The paper trail starts
+                here.
+              </p>
+            </li>
+            <li>
+              <span class="ico" aria-hidden="true"
+                ><svg
+                  viewBox="0 0 24 24"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <rect width="16" height="16" x="4" y="4" rx="2" />
+                  <rect width="6" height="6" x="9" y="9" rx="1" />
+                  <path d="M15 2v2" />
+                  <path d="M15 20v2" />
+                  <path d="M2 15h2" />
+                  <path d="M2 9h2" />
+                  <path d="M20 15h2" />
+                  <path d="M20 9h2" />
+                  <path d="M9 2v2" />
+                  <path d="M9 20v2" /></svg
+              ></span>
+              <time>August 2026</time>
+              <h3>Started learning C programming</h3>
+              <p>
+                Back to basics with C: memory management, pointers and low-level
+                logic. I wanted a stronger base under all the shiny frameworks.
+                Yes, on purpose.
+              </p>
+            </li>
+            <li>
+              <span class="ico" aria-hidden="true"
+                ><svg
+                  viewBox="0 0 24 24"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <rect width="18" height="7" x="3" y="3" rx="1" />
+                  <rect width="9" height="7" x="3" y="14" rx="1" />
+                  <rect width="5" height="7" x="16" y="14" rx="1" /></svg
+              ></span>
+              <time>October 2026</time>
+              <h3>Rebuilt AR.dev on a shared design system</h3>
+              <p>
+                I rebuilt AR.dev from scratch with one design system, a full
+                case study for every project, a live GitHub feed, better
+                accessibility and SEO, and a 404 page with a working terminal,
+                because why not.
+              </p>
+            </li>
+            <li>
+              <span class="ico" aria-hidden="true"
+                ><svg
+                  viewBox="0 0 24 24"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M3 3v16a2 2 0 0 0 2 2h16" />
+                  <path d="m19 9-5 5-4-4-3 3" /></svg
+              ></span>
+              <time>April - November 2026</time>
+              <h3>FinTrack v18: the biggest upgrade yet</h3>
+              <p>
+                Version 18 is out, and it's a bigger deal than the April
+                redesign. It builds on version 17's four-tab shell, PIN
+                security, insights engine and offline PWA to make a complete,
+                private finance tracker: no accounts, no cloud sync, no ads.
+                Your money, your business.
+              </p>
+            </li>
+            <li>
+              <span class="ico" aria-hidden="true"
+                ><svg
+                  viewBox="0 0 24 24"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path
+                    d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"
+                  /></svg
+              ></span>
+              <time>November 2026</time>
+              <h3>Launched NOVIQ</h3>
+              <p>
+                Meet NOVIQ, my store for learners and builders, launched a week
+                after its first commit. It has 14 resources (Word and text
+                packs, README templates, content drafts and print-ready
+                developer posters), plus a free library, bundles and UPI
+                ordering. No framework, no gateway, no sleep.
+              </p>
+            </li>
+            <li>
+              <span class="ico" aria-hidden="true"
+                ><svg
+                  viewBox="0 0 24 24"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path
+                    d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"
+                  />
+                  <path
+                    d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"
+                  /></svg
+              ></span>
+              <time>November 2026</time>
+              <h3>Launched Link Space</h3>
+              <p>
+                Link Space is one page that gathers my portfolio, projects and
+                socials behind a short address, so “where can I find your
+                stuff?” gets one link, not a list. Plain HTML, CSS and
+                JavaScript on its own subdomain.
+              </p>
+            </li>
+            <li>
+              <span class="ico" aria-hidden="true"
+                ><svg
+                  viewBox="0 0 24 24"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path
+                    d="M13.4 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7.4"
+                  />
+                  <path d="M2 6h4" />
+                  <path d="M2 10h4" />
+                  <path d="M2 14h4" />
+                  <path d="M2 18h4" />
+                  <path
+                    d="M21.378 5.626a1 1 0 1 0-3.004-3.004l-5.01 5.012a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z"
+                  /></svg
+              ></span>
+              <time>November 2026</time>
+              <h3>Launched DevLog</h3>
+              <p>
+                DevLog is my daily dev journal. One short entry a day becomes a
+                calendar, a 26-week activity grid, streaks, tag insights and a
+                searchable timeline, all exportable as a PDF. Peer pressure, but
+                from myself.
+              </p>
+            </li>
+            <li>
+              <span class="ico" aria-hidden="true"
+                ><svg
+                  viewBox="0 0 24 24"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M12 7v14" />
+                  <path
+                    d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"
+                  /></svg
+              ></span>
+              <time>December 2026</time>
+              <h3>Launched Plainly</h3>
+              <p>
+                Plainly is 50 plain-English notes on how the web works, from the
+                internet itself to Git, security and AI. Each has a level, a
+                reading time and its own two-ink illustration, plus search, a
+                random note and a glossary. Jargon, defeated.
+              </p>
+            </li>
+          </ol>
+          <p class="hand script">
+            The next milestone starts right after I finish this one…
+          </p>
+        </section>
+        <section
+          class="paper"
+          role="tabpanel"
+          id="contact"
+          aria-labelledby="tab-contact"
+          tabindex="0"
+        >
+          <p>
+            Have a project, an open-source work or just a hello? I usually reply
+            within a day (IST, UTC+5:30).
+          </p>
+          <div class="desk">
+            <form id="form">
+              <p class="hand">Dear Ayush,</p>
+              <label>I'm writing about<input name="subject" required /></label>
+              <label
+                >Here's the story<textarea
+                  name="message"
+                  rows="6"
+                  required
+                ></textarea>
+              </label>
+              <label
+                >Yours curiously,<input
+                  name="name"
+                  required
+                  autocomplete="name"
+                  placeholder="your name"
+              /></label>
+              <button class="btn">Open in email app</button>
+            </form>
+            <div class="side">
+              <div class="sticky blue">I read every message</div>
+              <div class="address">
+                <a href="mailto:ayushrathour.dev@gmail.com">
+                  <span class="ico" aria-hidden="true"
+                    ><svg
+                      viewBox="0 0 24 24"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <rect width="20" height="16" x="2" y="4" rx="2" />
+                      <path
+                        d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"
+                      /></svg
+                  ></span>
+                  <span
+                    ><strong>Email</strong
+                    ><small>ayushrathour.dev@gmail.com</small></span
+                  >
+                </a>
+                <button type="button" id="copy" aria-live="polite">
+                  Copy email
+                </button>
+              </div>
+              <div class="contacts">
+                <a href="https://github.com/ayush-rathour">
+                  <span class="ico" aria-hidden="true"
+                    ><svg
+                      viewBox="0 0 24 24"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path
+                        d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"
+                      />
+                      <path d="M9 18c-4.51 2-5-2-7-2" /></svg
+                  ></span>
+                  <span
+                    ><strong>GitHub</strong><small>ayush-rathour</small></span
+                  >
+                </a>
+                <a href="https://www.linkedin.com/in/ayushrathourrr/">
+                  <span class="ico" aria-hidden="true"
+                    ><svg
+                      viewBox="0 0 24 24"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path
+                        d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"
+                      />
+                      <rect width="4" height="12" x="2" y="9" />
+                      <circle cx="4" cy="4" r="2" /></svg
+                  ></span>
+                  <span
+                    ><strong>LinkedIn</strong
+                    ><small>ayushrathourrr</small></span
+                  >
+                </a>
+                <a href="https://www.instagram.com/ayushrathourrr">
+                  <span class="ico" aria-hidden="true"
+                    ><svg
+                      viewBox="0 0 24 24"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+                      <path
+                        d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"
+                      />
+                      <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" /></svg
+                  ></span>
+                  <span
+                    ><strong>Instagram</strong
+                    ><small>@ayushrathourrr</small></span
+                  >
+                </a>
+                <a href="https://ayushrathour.site/">
+                  <span class="ico" aria-hidden="true"
+                    ><svg
+                      viewBox="0 0 24 24"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <rect width="20" height="14" x="2" y="3" rx="2" />
+                      <line x1="8" x2="16" y1="21" y2="21" />
+                      <line x1="12" x2="12" y1="17" y2="21" /></svg
+                  ></span>
+                  <span
+                    ><strong>My work</strong
+                    ><small>ayushrathour.site</small></span
+                  >
+                </a>
+                <a href="https://links.ayushrathour.site/">
+                  <span class="ico" aria-hidden="true"
+                    ><svg
+                      viewBox="0 0 24 24"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path
+                        d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"
+                      />
+                      <path
+                        d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"
+                      /></svg
+                  ></span>
+                  <span
+                    ><strong>All links</strong
+                    ><small>links.ayushrathour.site</small></span
+                  >
+                </a>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+      <svg
+        class="ribbon wave"
+        aria-hidden="true"
+        viewBox="0 0 600 160"
+        preserveAspectRatio="none"
+      >
+        <path d="M-40 120C130 -10 330 170 640 40" />
+      </svg>
+      <footer>
+        <p class="bye">Let's build something.</p>
+        <p class="who">
+          Student developer and UI designer in Saharanpur, India. Open to
+          collaborative projects, open source and solo work.
+        </p>
+        <nav aria-label="Footer">
+          <a href="https://ayushrathour.site/">My work</a>
+          <a href="https://github.com/ayush-rathour">GitHub</a>
+          <a href="https://www.linkedin.com/in/ayushrathourrr/">LinkedIn</a>
+          <a href="https://www.instagram.com/ayushrathourrr">Instagram</a>
+          <a href="https://links.ayushrathour.site/">All links</a>
+          <a href="mailto:ayushrathour.dev@gmail.com">Email me</a>
+        </nav>
+        <p class="base">© 2026 Ayush Rathour</p>
+      </footer>
+    </div>
+  </body>
+</html>

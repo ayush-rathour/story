@@ -13,25 +13,7 @@ h3 {
 p {
   margin: 0;
 }
-.tab {
-  display: flex;
-  gap: 8px;
-  align-items: center;
-  min-height: 46px;
-  padding: 0 16px;
-  border: 0;
-  border-radius: 12px 12px 0 0;
-  font:
-    700 15px "Instrument Sans",
-    sans-serif;
-  color: #1b2a4a;
-  cursor: pointer;
-  opacity: 0.72;
-}
-.tab[aria-pressed="true"] {
-  opacity: 1;
-  min-height: 56px;
-}
+
 .paper {
   display: flex;
   flex-direction: column;
@@ -218,16 +200,7 @@ figure img {
   width: 275px;
   height: auto;
 }
-.tabs {
-  display: flex;
-  gap: 6px;
-  align-items: flex-end;
-  overflow-x: auto;
-  min-height: 56px;
-}
-.tab {
-  flex: none;
-}
+
 .paper[hidden] {
   display: none;
 }
@@ -416,10 +389,6 @@ ol.timeline {
 .desk form {
   flex: 1 1 360px;
   padding: 24px;
-  background: #fff;
-  border: 1px solid #1b2a4a33;
-  border-radius: 16px;
-  border-top: 8px solid #c9e6f7;
 }
 .side {
   flex: 1 1 260px;
@@ -557,36 +526,6 @@ h2.year {
 }
 
 /* Tabs: short labels under icons, all five fit on phones */
-.tab .short {
-  display: none;
-}
-@media (max-width: 600px) {
-  .tabs {
-    gap: 3px;
-    overflow: visible;
-    min-height: 66px;
-  }
-  .tab {
-    flex: 1 1 0;
-    min-width: 0;
-    flex-direction: column;
-    justify-content: center;
-    gap: 4px;
-    min-height: 58px;
-    padding: 0;
-    font-size: clamp(10px, 3vw, 12px);
-    line-height: 1.2;
-  }
-  .tab[aria-pressed="true"] {
-    min-height: 66px;
-  }
-  .tab .long {
-    display: none;
-  }
-  .tab .short {
-    display: inline;
-  }
-}
 
 /* Light studio theme: lavender white, black type, electric blue */
 :root {
@@ -679,25 +618,7 @@ footer .bye {
 header .hand {
   color: var(--blue);
 }
-.tabs {
-  gap: 10px;
-  padding: 4px 0;
-  margin-bottom: 16px;
-  align-items: center;
-}
-.tab,
-.tab[aria-pressed="true"] {
-  min-height: 50px;
-  border-radius: 99px;
-  background: var(--pill);
-  color: var(--ink);
-  opacity: 1;
-  font-weight: 600;
-}
-.tab[aria-selected="true"] {
-  background: var(--dark);
-  color: #fff;
-}
+
 .paper {
   background: #fff;
   color: var(--ink);
@@ -820,60 +741,15 @@ footer nav a:hover {
   outline-offset: 2px;
 }
 @media (max-width: 600px) {
-  .tabs {
-    gap: 4px;
-  }
-  .tab,
-  .tab[aria-pressed="true"] {
-    min-height: 60px;
-    padding: 0;
-    border-radius: 18px;
-  }
   .swoosh path {
     stroke-width: 22;
   }
 }
 
 /* Floating tab bar */
-.tabs {
-  position: sticky;
-  top: calc(10px + env(safe-area-inset-top, 0px));
-  justify-content: center;
-  z-index: 20;
-  padding: 8px;
-  margin: 0 -8px 12px;
-  border-radius: 99px;
-  transition:
-    background 0.25s,
-    box-shadow 0.25s;
-}
-.tabs.floating {
-  background: #ffffffe6;
-  width: max-content;
-  max-width: 100%;
-  margin-inline: auto;
-  justify-content: safe center;
-  backdrop-filter: blur(14px);
-  -webkit-backdrop-filter: blur(14px);
-  box-shadow: 0 10px 30px #2b2d3a24;
-}
+
 .paper {
   scroll-margin-top: 96px;
-}
-@media (max-width: 600px) {
-  .tabs {
-    margin: 0 0 12px;
-    padding: 6px;
-    border-radius: 24px;
-  }
-  .tabs.floating {
-    width: 100%;
-  }
-}
-@media (prefers-reduced-motion: reduce) {
-  .tabs {
-    transition: none;
-  }
 }
 
 /* Skills */
@@ -1002,4 +878,236 @@ body {
   font-size: 28px;
   line-height: 1.25;
   letter-spacing: 0;
+}
+
+/* Tab bar: one dark dock, a blue marker slides to the open tab */
+.tabs {
+  position: sticky;
+  top: calc(10px + env(safe-area-inset-top, 0px));
+  z-index: 20;
+  display: flex;
+  align-self: center;
+  gap: 4px;
+  padding: 6px;
+  border-radius: 99px;
+  background: var(--dark);
+  box-shadow: 0 12px 30px #2b2d3a33;
+}
+.tabs::before {
+  content: "";
+  position: absolute;
+  top: 6px;
+  bottom: 6px;
+  left: 0;
+  width: var(--w, 0);
+  border-radius: 99px;
+  background: var(--blue);
+  transform: translateX(var(--x, 0));
+  transition:
+    transform 0.35s cubic-bezier(0.3, 1.3, 0.5, 1),
+    width 0.35s;
+}
+.tab {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 48px;
+  padding: 0 18px;
+  border: 0;
+  border-radius: 99px;
+  background: none;
+  color: #c9cbdb;
+  font:
+    600 15px "Instrument Sans",
+    sans-serif;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.tab:hover,
+.tab[aria-selected="true"] {
+  color: #fff;
+}
+.tab:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: -4px;
+}
+.tab .short {
+  display: none;
+}
+main {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+/* Phones: the dock sits at the bottom, within thumb reach */
+@media (max-width: 720px) {
+  .tabs {
+    position: fixed;
+    top: auto;
+    left: 10px;
+    right: 10px;
+    bottom: calc(10px + env(safe-area-inset-bottom, 0px));
+    gap: 0;
+    border-radius: 24px;
+  }
+  .tabs::before {
+    border-radius: 18px;
+  }
+  .tab {
+    flex: 1 1 0;
+    min-width: 0;
+    min-height: 56px;
+    flex-direction: column;
+    gap: 3px;
+    padding: 0;
+    border-radius: 18px;
+    font-size: clamp(10px, 3vw, 12px);
+  }
+  .tab .long {
+    display: none;
+  }
+  .tab .short {
+    display: inline;
+  }
+  .page {
+    padding-bottom: calc(110px + env(safe-area-inset-bottom, 0px));
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .tabs::before {
+    transition: none;
+  }
+}
+
+/* Liquid glass: see-through fill, blurred backdrop, light caught on the rim */
+.tabs,
+.pill {
+  background: linear-gradient(135deg, #ffffffa6, #ffffff40 55%, #ffffff73);
+  -webkit-backdrop-filter: blur(14px) saturate(190%);
+  backdrop-filter: blur(14px) saturate(190%);
+  border: 1px solid #ffffffb3;
+  box-shadow:
+    inset 0 1px 1px #fff,
+    inset 0 -1px 2px #2f36f033,
+    0 0 0 1px #2b2d3a14,
+    0 10px 30px #2b2d3a26;
+}
+.pill {
+  color: var(--ink);
+}
+.pill::after {
+  background: var(--blue);
+}
+.tabs::before {
+  background: linear-gradient(180deg, #4a51ffe6, #2f36f0d1);
+  box-shadow:
+    inset 0 1px 1px #ffffffb3,
+    inset 0 -2px 4px #00000026,
+    0 4px 12px #2f36f04d;
+}
+.tab {
+  color: var(--ink);
+}
+.tab:hover {
+  color: var(--blue);
+}
+.tab[aria-selected="true"] {
+  color: #fff;
+}
+.tab:focus-visible {
+  outline-color: var(--blue);
+}
+.tab[aria-selected="true"]:focus-visible {
+  outline-color: #fff;
+}
+.pill:hover {
+  background-color: #fff;
+}
+.pill:active {
+  transform: scale(0.96);
+}
+/* Solid fallback for people who turn transparency off */
+@media (prefers-reduced-transparency: reduce) {
+  .tabs,
+  .pill {
+    background: #fff;
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+}
+
+/* Glass across the theme. Soft colour behind gives it something to refract */
+body {
+  background:
+    radial-gradient(circle at 8% 30%, #2f36f02e, transparent 34%),
+    radial-gradient(circle at 92% 55%, #8fb8ea59, transparent 36%),
+    radial-gradient(circle at 20% 85%, #b9a5ff40, transparent 34%), var(--bg);
+}
+.paper {
+  background: #ffffffb8;
+  -webkit-backdrop-filter: blur(22px) saturate(170%);
+  backdrop-filter: blur(22px) saturate(170%);
+  border: 1px solid #fff;
+  box-shadow: 0 20px 50px #2b2d3a14;
+}
+/* Inner pieces get the rim and tint only, so scrolling stays smooth */
+.card,
+.facts .card,
+.facts .card:first-child,
+#skills .grid .card,
+.certs,
+.sticky,
+.sticky.blue,
+.ico,
+.card.pink .ico,
+.card.blue .ico,
+.timeline li:nth-child(n) > .ico,
+input,
+textarea,
+.address a,
+.address button {
+  background: linear-gradient(135deg, #e9eaffcc, #ffffff99 55%, #dfe0ff99);
+  border: 1px solid #fff;
+  box-shadow:
+    inset 0 1px 1px #fff,
+    inset 0 -1px 2px #2f36f026,
+    0 6px 18px #2b2d3a12;
+}
+.learn,
+.seek,
+.address,
+.btn,
+button.btn {
+  background: linear-gradient(135deg, #5b62ff, #2f36f0 55%, #252bd0);
+  box-shadow:
+    inset 0 1px 1px #ffffffa6,
+    inset 0 -2px 6px #00000033,
+    0 10px 24px #2f36f040;
+}
+#skills .learn li {
+  background: #ffffffe0;
+}
+#skills .learn li.now {
+  background: #ffffff29;
+}
+@media (prefers-reduced-transparency: reduce) {
+  .paper {
+    background: #fff;
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+}
+
+#form-status {
+  margin: 0;
+  font-weight: 700;
+}
+#form-status:empty {
+  display: none;
+}
+button.btn:disabled {
+  opacity: 0.6;
+  cursor: wait;
 }

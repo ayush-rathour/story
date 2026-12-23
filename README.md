@@ -6,20 +6,20 @@ This site shows how I think. [My portfolio](https://ayushrathour.site/) shows wh
 
 ## What's inside
 
-| Tab | What you'll find |
-| --- | --- |
-| My story | A letter about how curiosity turned into code |
-| Life and next | College, books, music and what I'm looking for |
-| Skills | What I use, what I'm learning, courses and certificates |
-| Milestones | A timeline from May 2022 to December 2026 |
-| Contact | A message form, email and social links |
+| Tab           | What you'll find                                        |
+| ------------- | ------------------------------------------------------- |
+| My story      | A letter about how curiosity turned into code           |
+| Life and next | College, books, music and what I'm looking for          |
+| Skills        | What I use, what I'm learning, courses and certificates |
+| Milestones    | A timeline from May 2022 to December 2026               |
+| Contact       | A message form, email and social links                  |
 
 ## Features
 
 - Tabs linked to the URL (`#story`, `#now`, `#skills`, `#log`, `#contact`), so any section can be shared
 - Left and right arrow keys move between tabs
-- A tab bar that floats once it reaches the top of the screen
-- A contact form that opens your email app with the message filled in
+- A tab dock with a sliding marker: at the top on desktop, at the bottom on phones
+- A contact form that sends messages from the page itself, using Web3Forms
 - One-click email copy
 
 ## Built with

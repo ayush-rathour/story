@@ -9,10 +9,10 @@
       content="Ayush Rathour, student developer and UI designer. Started on a phone, now building for the web."
     />
     <meta name="theme-color" content="#f0f1fa" />
-    <link rel="icon" href="favicon.ico" sizes="32x32" />
-    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
-    <link rel="icon" href="favicon.png" type="image/png" sizes="192x192" />
-    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+    <link rel="icon" href="favicon.ico?v=3" sizes="32x32" />
+    <link rel="icon" href="favicon.svg?v=3" type="image/svg+xml" />
+    <link rel="icon" href="favicon.png?v=3" type="image/png" sizes="192x192" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png?v=3" />
     <link
       rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Caveat:wght@600&display=swap"
@@ -353,6 +353,10 @@
                 from start to finish. I usually reply within a day.
               </p>
             </div>
+            <p>
+              Before designing my own portfolio, I spent weeks studying the UI
+              of more than 200 award-winning portfolios.
+            </p>
             <p>This page shows how I think. My other pages show what I make.</p>
           </article>
         </section>
@@ -838,24 +842,54 @@
             within a day (IST, UTC+5:30).
           </p>
           <div class="desk">
-            <form id="form">
+            <form
+              id="form"
+              action="https://api.web3forms.com/submit"
+              method="POST"
+            >
+              <input
+                type="hidden"
+                name="access_key"
+                value="8395aab8-aade-4a90-b78f-f7988ec23adf"
+              />
+              <input type="hidden" name="from_name" value="Curious Mail" />
+              <input
+                type="checkbox"
+                name="botcheck"
+                tabindex="-1"
+                autocomplete="off"
+                style="display: none"
+              />
+
               <p class="hand">Dear Ayush,</p>
-              <label>I'm writing about<input name="subject" required /></label>
+
+              <label
+                >I'm writing about<input
+                  name="subject"
+                  required
+                  placeholder="something cool"
+              /></label>
+
               <label
                 >Here's the story<textarea
                   name="message"
                   rows="6"
                   required
+                  placeholder="Tell me more..."
                 ></textarea>
               </label>
+
               <label
                 >Yours curiously,<input
-                  name="name"
+                  name="email"
+                  type="email"
                   required
-                  autocomplete="name"
-                  placeholder="your name"
+                  autocomplete="email"
+                  placeholder="your email"
               /></label>
-              <button class="btn">Open in email app</button>
+
+              <button class="btn">Send message</button>
+              <p id="form-status" role="status"></p>
             </form>
             <div class="side">
               <div class="sticky blue">I read every message</div>

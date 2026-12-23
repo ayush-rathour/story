@@ -40,10 +40,8 @@ function scrollToPanel(id) {
 function openFromBar(id) {
   selectTab(id);
   history.replaceState(null, "", `#${id}`);
-  // If the reader was far down the last panel, bring the new one into view
-  if (document.getElementById(id).getBoundingClientRect().top < 0) {
-    scrollToPanel(id);
-  }
+  // Every tab switch starts at the top of the new section
+  scrollToPanel(id);
 }
 
 tabs.forEach((tab, i) => {
@@ -146,4 +144,25 @@ form.addEventListener("submit", async (event) => {
     sendButton.disabled = false;
     sendButton.textContent = sendLabel;
   }
+});
+
+/* ---------- Case studies ---------- */
+document.querySelectorAll("[data-case]").forEach((card) => {
+  const box = document.getElementById(card.dataset.case);
+  card.addEventListener("click", () => {
+    box.showModal();
+    box.scrollTop = 0;
+  });
+  // A click on the dimmed backdrop closes it; Esc works on its own
+  box.addEventListener("click", (event) => {
+    if (event.target !== box) return;
+    const r = box.getBoundingClientRect();
+    if (
+      event.clientX < r.left ||
+      event.clientX > r.right ||
+      event.clientY < r.top ||
+      event.clientY > r.bottom
+    )
+      box.close();
+  });
 });

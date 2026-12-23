@@ -33,7 +33,7 @@ HTML, CSS and vanilla JavaScript, with Instrument Sans and Caveat from Google Fo
 ├── index.html            # Page content
 ├── style.css             # Styling
 ├── script.js             # Tabs, contact form, copy button
-├── profile_photo.webp    # Profile picture
+├── profile_photo.png     # Profile picture
 ├── favicon.ico           # Icons
 ├── favicon.png
 ├── favicon.svg

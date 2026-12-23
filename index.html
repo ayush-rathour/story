@@ -54,10 +54,10 @@
         </div>
         <figure>
           <img
-            src="profile_photo.webp"
+            src="profile_photo.png"
             alt="Ayush Rathour"
             width="275"
-            height="335"
+            height="324"
           />
           <figcaption class="hand">hello, that's me</figcaption>
         </figure>
@@ -76,6 +76,7 @@
             type="button"
             class="tab"
             role="tab"
+            aria-label="My story"
             id="tab-story"
             aria-controls="story"
           >
@@ -85,7 +86,7 @@
               height="18"
               stroke="currentColor"
               stroke-width="1.8"
-              viewbox="0 0 24 24"
+              viewBox="0 0 24 24"
               width="18"
               stroke-linecap="round"
               stroke-linejoin="round"
@@ -94,12 +95,13 @@
               <path
                 d="M16.376 3.622a1 1 0 0 1 3.002 3.002L7.368 18.635a2 2 0 0 1-.855.506l-2.872.838a.5.5 0 0 1-.62-.62l.838-2.872a2 2 0 0 1 .506-.854z"
               /></svg
-            ><span class="long">My story</span><span class="short">Story</span>
+            ><span class="label">My story</span>
           </button>
           <button
             type="button"
             class="tab"
             role="tab"
+            aria-label="Life and next"
             id="tab-now"
             aria-controls="now"
           >
@@ -109,7 +111,7 @@
               height="18"
               stroke="currentColor"
               stroke-width="1.8"
-              viewbox="0 0 24 24"
+              viewBox="0 0 24 24"
               width="18"
               stroke-linecap="round"
               stroke-linejoin="round"
@@ -122,13 +124,13 @@
               <path
                 d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"
               /></svg
-            ><span class="long">Life and next</span
-            ><span class="short">Life</span>
+            ><span class="label">Life and next</span>
           </button>
           <button
             type="button"
             class="tab"
             role="tab"
+            aria-label="Skills"
             id="tab-skills"
             aria-controls="skills"
           >
@@ -138,7 +140,7 @@
               height="18"
               stroke="currentColor"
               stroke-width="1.8"
-              viewbox="0 0 24 24"
+              viewBox="0 0 24 24"
               width="18"
               stroke-linecap="round"
               stroke-linejoin="round"
@@ -146,12 +148,36 @@
               <path d="m18 16 4-4-4-4" />
               <path d="m6 8-4 4 4 4" />
               <path d="m14.5 4-5 16" /></svg
-            >Skills
+            ><span class="label">Skills</span>
           </button>
           <button
             type="button"
             class="tab"
             role="tab"
+            aria-label="Case studies"
+            id="tab-work"
+            aria-controls="work"
+          >
+            <svg
+              aria-hidden="true"
+              fill="none"
+              height="18"
+              width="18"
+              stroke="currentColor"
+              stroke-width="1.8"
+              viewBox="0 0 24 24"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <rect width="20" height="14" x="2" y="7" rx="2" />
+              <path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2" /></svg
+            ><span class="label">Case studies</span>
+          </button>
+          <button
+            type="button"
+            class="tab"
+            role="tab"
+            aria-label="Milestones"
             id="tab-log"
             aria-controls="log"
           >
@@ -161,7 +187,7 @@
               height="18"
               stroke="currentColor"
               stroke-width="1.8"
-              viewbox="0 0 24 24"
+              viewBox="0 0 24 24"
               width="18"
               stroke-linecap="round"
               stroke-linejoin="round"
@@ -176,12 +202,13 @@
                 d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"
               />
               <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z" /></svg
-            >Milestones
+            ><span class="label">Milestones</span>
           </button>
           <button
             type="button"
             class="tab"
             role="tab"
+            aria-label="Contact"
             id="tab-contact"
             aria-controls="contact"
           >
@@ -191,14 +218,14 @@
               height="18"
               stroke="currentColor"
               stroke-width="1.8"
-              viewbox="0 0 24 24"
+              viewBox="0 0 24 24"
               width="18"
               stroke-linecap="round"
               stroke-linejoin="round"
             >
               <rect width="20" height="16" x="2" y="4" rx="2" />
               <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" /></svg
-            >Contact
+            ><span class="label">Contact</span>
           </button>
         </div>
         <section
@@ -466,6 +493,381 @@
         <section
           class="paper"
           role="tabpanel"
+          id="work"
+          aria-labelledby="tab-work"
+          tabindex="0"
+        >
+          <h2>How the things got made.</h2>
+          <p>Pick a project to read its story.</p>
+          <div class="case-grid">
+            <button
+              type="button"
+              class="case-card"
+              data-case="case-0"
+              aria-haspopup="dialog"
+            >
+              <b>FinTrack</b><span>Privacy-first expense tracker</span>
+            </button>
+            <button
+              type="button"
+              class="case-card"
+              data-case="case-1"
+              aria-haspopup="dialog"
+            >
+              <b>NOVIQ</b
+              ><span
+                >Word &amp; text packs and developer posters, made in
+                India</span
+              >
+            </button>
+            <button
+              type="button"
+              class="case-card"
+              data-case="case-2"
+              aria-haspopup="dialog"
+            >
+              <b>Link Space</b><span>One link for everything I make</span>
+            </button>
+            <button
+              type="button"
+              class="case-card"
+              data-case="case-3"
+              aria-haspopup="dialog"
+            >
+              <b>Varun's Artist Portfolio</b
+              ><span>A shop window for his sketches</span>
+            </button>
+            <button
+              type="button"
+              class="case-card"
+              data-case="case-4"
+              aria-haspopup="dialog"
+            >
+              <b>Shaurya's Developer Portfolio</b
+              ><span>Responsive, refined and smoother</span>
+            </button>
+            <button
+              type="button"
+              class="case-card"
+              data-case="case-5"
+              aria-haspopup="dialog"
+            >
+              <b>DevLog</b
+              ><span>A personal record of my development journey</span>
+            </button>
+            <button
+              type="button"
+              class="case-card"
+              data-case="case-6"
+              aria-haspopup="dialog"
+            >
+              <b>Plainly</b
+              ><span>Plain-English notes on how the web works</span>
+            </button>
+            <button
+              type="button"
+              class="case-card"
+              data-case="case-7"
+              aria-haspopup="dialog"
+            >
+              <b>Python Utilities</b
+              ><span>Mini projects for everyday problems</span>
+            </button>
+            <button
+              type="button"
+              class="case-card"
+              data-case="case-8"
+              aria-haspopup="dialog"
+            >
+              <b>C Projects</b><span>Fundamentals, written from scratch</span>
+            </button>
+          </div>
+          <p>
+            Looking for the project links? They are on
+            <a href="https://links.ayushrathour.site">Link Space</a>.
+          </p>
+          <dialog class="case-box" id="case-0" aria-labelledby="case-0-t">
+            <form method="dialog">
+              <button aria-label="Close case study">Close</button>
+            </form>
+            <h2 id="case-0-t">FinTrack</h2>
+            <p>An expense tracker that lives entirely in your browser.</p>
+            <p class="case-tags">
+              <span>Designer &amp; developer</span><span>Oct 2024</span>
+            </p>
+            <h3>What it does</h3>
+            <ul>
+              <li>Log an expense in seconds</li>
+              <li>Search, sort and filter a long history instantly</li>
+              <li>Charts and insights that explain where the money goes</li>
+            </ul>
+            <h3>The hard part</h3>
+            <p>
+              It began as a humble text box. Making it accurate and dependable
+              on a huge history was the hard part, and it humbled me a little.
+            </p>
+            <h3>Outcome</h3>
+            <p>
+              FinTrack is the project I'm proudest of: a complete app, from
+              design to security to offline support, built without a framework.
+            </p>
+          </dialog>
+          <dialog class="case-box" id="case-1" aria-labelledby="case-1-t">
+            <form method="dialog">
+              <button aria-label="Close case study">Close</button>
+            </form>
+            <h2 id="case-1-t">NOVIQ</h2>
+            <p>
+              A store for learners and builders: interview and exam notes,
+              README templates, content drafts and print-ready developer
+              posters, with a free library to try first.
+            </p>
+            <p class="case-tags">
+              <span>Designer &amp; developer</span><span>Nov 2026</span>
+            </p>
+            <h3>What it does</h3>
+            <ul>
+              <li>Contents, formats and licence stated up front</li>
+              <li>
+                Word and text files that open anywhere, plus print-ready PDF and
+                PNG posters
+              </li>
+              <li>A free library to judge the quality before you buy</li>
+            </ul>
+            <h3>The hard part</h3>
+            <p>
+              Without a payment gateway, a stranger has to pay a small shop by
+              QR code and wait for a human to reply. That only works if every
+              step is obvious.
+            </p>
+            <h3>Outcome</h3>
+            <p>
+              NOVIQ went from first commit to a full storefront in a week, and
+              it has been refined since, from what it sells to how it takes
+              orders.
+            </p>
+          </dialog>
+          <dialog class="case-box" id="case-2" aria-labelledby="case-2-t">
+            <form method="dialog">
+              <button aria-label="Close case study">Close</button>
+            </form>
+            <h2 id="case-2-t">Link Space</h2>
+            <p>
+              One page that gathers my portfolio, projects and socials, so when
+              someone asks where to find my stuff I send one short link instead
+              of a novel.
+            </p>
+            <p class="case-tags">
+              <span>Designer &amp; developer</span
+              ><span>Personal link hub</span>
+            </p>
+            <h3>What it does</h3>
+            <ul>
+              <li>One short link to share anywhere</li>
+              <li>Portfolio, projects and profiles gathered together</li>
+              <li>Loads fast and reads clearly on a phone</li>
+            </ul>
+            <h3>The hard part</h3>
+            <p>
+              With a page this small, the hard part was restraint. It's tempting
+              to add every profile, project and achievement, but a link hub that
+              shows everything stops being a shortcut.
+            </p>
+            <h3>Outcome</h3>
+            <p>
+              Link Space is a small project with a clear job: one address that
+              opens the rest of my work.
+            </p>
+          </dialog>
+          <dialog class="case-box" id="case-3" aria-labelledby="case-3-t">
+            <form method="dialog">
+              <button aria-label="Close case study">Close</button>
+            </form>
+            <h2 id="case-3-t">Varun's Artist Portfolio</h2>
+            <p>
+              A place where Varun could show off his sketch art and take orders.
+            </p>
+            <p class="case-tags">
+              <span>UI/UX &amp; navigation</span
+              ><span>7 days to first launch</span>
+            </p>
+            <h3>What it does</h3>
+            <ul>
+              <li>The artwork comes first, the interface second</li>
+              <li>A simple way for visitors to place orders</li>
+              <li>Many artworks that still load quickly</li>
+            </ul>
+            <h3>The hard part</h3>
+            <p>
+              A portfolio of artwork means a lot of images. Getting them all to
+              load quickly, inside a seven-day schedule and with limited tools,
+              was the hardest part, and the one that most changed how the site
+              felt.
+            </p>
+            <h3>Outcome</h3>
+            <p>The site launched within a week and the client was happy.</p>
+          </dialog>
+          <dialog class="case-box" id="case-4" aria-labelledby="case-4-t">
+            <form method="dialog">
+              <button aria-label="Close case study">Close</button>
+            </form>
+            <h2 id="case-4-t">Shaurya's Developer Portfolio</h2>
+            <p>
+              A glow-up for an existing developer portfolio: stronger responsive
+              layout, better UI/UX and scroll-triggered transitions for a
+              smoother ride.
+            </p>
+            <p class="case-tags">
+              <span>UI/UX &amp; responsiveness</span
+              ><span>Responsive layout, transitions</span>
+            </p>
+            <h3>What it does</h3>
+            <ul>
+              <li>A layout that holds up on every screen size</li>
+              <li>A cleaner, more consistent interface</li>
+              <li>Smoother movement between sections</li>
+            </ul>
+            <h3>The hard part</h3>
+            <p>
+              Making the layout behave on every screen size was the hardest
+              part, and also the part that improved the result most. Responsive
+              design: never fun, always worth it.
+            </p>
+            <h3>Outcome</h3>
+            <p>
+              The portfolio shipped with a stronger responsive layout, a cleaner
+              interface and smoother transitions.
+            </p>
+          </dialog>
+          <dialog class="case-box" id="case-5" aria-labelledby="case-5-t">
+            <form method="dialog">
+              <button aria-label="Close case study">Close</button>
+            </form>
+            <h2 id="case-5-t">DevLog</h2>
+            <p>A daily journal for my dev work, one day at a time.</p>
+            <p class="case-tags">
+              <span>Designer &amp; developer</span><span>Nov 2026</span>
+            </p>
+            <h3>What it does</h3>
+            <ul>
+              <li>Log what I did each day in a few lines</li>
+              <li>
+                See consistency at a glance with streaks and an activity grid
+              </li>
+              <li>
+                See where my time went, by tag, for all time, this year or this
+                month
+              </li>
+            </ul>
+            <h3>The hard part</h3>
+            <p>
+              The hard part was deciding what counts. A streak that resets
+              harshly feels like a punishment, and one that's too forgiving
+              means nothing.
+            </p>
+            <h3>Outcome</h3>
+            <p>
+              DevLog is young, so the numbers describe what exists today, not
+              long-term use.
+            </p>
+          </dialog>
+          <dialog class="case-box" id="case-6" aria-labelledby="case-6-t">
+            <form method="dialog">
+              <button aria-label="Close case study">Close</button>
+            </form>
+            <h2 id="case-6-t">Plainly</h2>
+            <p>
+              Fifty short notes that explain how the web works without the
+              jargon wall, from how the internet actually works to Git, design,
+              security and AI.
+            </p>
+            <p class="case-tags">
+              <span>Writer, designer &amp; developer</span><span>Dec 2026</span>
+            </p>
+            <h3>What it does</h3>
+            <ul>
+              <li>One idea per note, in everyday words</li>
+              <li>
+                A level and a reading time on every note, so you know what you
+                are starting
+              </li>
+              <li>
+                Five topics: Development, Technology, Design, Security and AI
+              </li>
+            </ul>
+            <h3>The hard part</h3>
+            <p>
+              Writing something short and plain is harder than writing something
+              long and technical. Each note needs one clear idea, an honest
+              level of detail and an everyday comparison that does not mislead,
+              and fifty of them need to sound like the same person at the same
+              level.
+            </p>
+            <h3>Outcome</h3>
+            <p>Plainly is new, so there are no traffic numbers to show.</p>
+          </dialog>
+          <dialog class="case-box" id="case-7" aria-labelledby="case-7-t">
+            <form method="dialog">
+              <button aria-label="Close case study">Close</button>
+            </form>
+            <h2 id="case-7-t">Python Utilities</h2>
+            <p>
+              A pile of beginner-friendly command-line projects from my Python
+              days, from a calculator and converters to ATM, ticket-booking and
+              billing systems.
+            </p>
+            <p class="case-tags"><span>Author</span><span>June 2024</span></p>
+            <h3>What it does</h3>
+            <ul>
+              <li>Practice with familiar, real-world problems</li>
+              <li>Functions, loops, conditions and input in every program</li>
+              <li>Python's standard library only, with nothing to install</li>
+            </ul>
+            <h3>The hard part</h3>
+            <p>
+              A calculator is easy to make work once. The harder part is making
+              it behave sensibly with unexpected input and present results
+              clearly, and keeping that discipline as the programs grew from
+              simple tools into larger systems.
+            </p>
+            <h3>Outcome</h3>
+            <p>
+              The collection gave me solid Python fundamentals and a habit of
+              finishing small programs properly before starting bigger ones.
+            </p>
+          </dialog>
+          <dialog class="case-box" id="case-8" aria-labelledby="case-8-t">
+            <form method="dialog">
+              <button aria-label="Close case study">Close</button>
+            </form>
+            <h2 id="case-8-t">C Projects</h2>
+            <p>
+              A growing pile of console programs from my C adventures: an
+              airline ticket booking system, an ATM banking system and a movie
+              ticket booking system.
+            </p>
+            <p class="case-tags"><span>Author</span><span>August 2026</span></p>
+            <h3>What it does</h3>
+            <ul>
+              <li>A solid grasp of programming logic</li>
+              <li>
+                Confidence with variables, conditions, loops and functions
+              </li>
+              <li>A smooth write, compile, run and fix routine</li>
+            </ul>
+            <h3>The hard part</h3>
+            <p>
+              At this level things feel comfortable. The real challenge starts
+              with pointers and memory management, which I'm learning now and
+              which will shape the next programs.
+            </p>
+            <h3>Outcome</h3>
+            <p>A young collection and an honest start.</p>
+          </dialog>
+        </section>
+        <section
+          class="paper"
+          role="tabpanel"
           id="log"
           aria-labelledby="tab-log"
           tabindex="0"
@@ -617,6 +1019,23 @@
                 portfolio. I led UI/UX, the responsive layout and the subtle
                 animations, with real requirements, real deadlines and a real
                 person to keep happy. Character building.
+              </p>
+            </li>
+            <li>
+              <span class="ico" aria-hidden="true"
+                ><svg
+                  viewBox="0 0 24 24"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="m16 18 6-6-6-6M8 6l-6 6 6 6" /></svg
+              ></span>
+              <time>Collaboration</time>
+              <h3>Polished Shaurya’s developer portfolio</h3>
+              <p>
+                I helped Shaurya give his portfolio a cleaner interface, a
+                better mobile layout and scroll-triggered transitions. It’s
+                archived now, so there’s no live link.
               </p>
             </li>
           </ol>
